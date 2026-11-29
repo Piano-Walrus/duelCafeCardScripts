@@ -1,0 +1,19 @@
+"commands":[
+    {
+        "conditions":{
+            "AND":[
+                {
+                    "prev_range":[20,24]
+                },
+                {
+                    "control_self":"IS_MONSTER && NAME == %Argostars%",
+                    "zone":3
+                }
+            ]
+        },
+        "trigger_range":[10,14],
+        "options":[
+            "label=Gain 500 LP¬add_lp=500"
+        ]
+    }
+]
