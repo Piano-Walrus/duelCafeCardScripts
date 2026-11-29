@@ -1,0 +1,8 @@
+"commands":[
+  {
+    "trigger_range":[20,24],
+    "options":[
+      "label=Add 1 \"Angelechy\" Spell/Trap from your Deck to your hand¬search(0,255,[0],\"IS_SPELL_OR_TRAP && NAME == %Angelechy%\")"
+    ]
+  }
+]
