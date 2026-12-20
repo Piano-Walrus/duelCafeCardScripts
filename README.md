@@ -46,7 +46,7 @@ The next and final property in every script should always be `commands`, which e
 | `trigger`, `trigger_range`, and `trigger_list`  | int, int[], int[]  | See [Triggers](https://github.com/Piano-Walrus/duelCafeCardScripts/tree/main?tab=readme-ov-file#triggers) below.  |
 | **Conditions**  | Various  | See [Conditions](https://github.com/Piano-Walrus/duelCafeCardScripts/tree/main?tab=readme-ov-file#conditions) below.  |
 
-***NOTE:** The `msg` property also supports Rich Text formatting. This is rarely necessary, but can sometimes help with certain disclaimers, like the one in the script for [Mitsurugi Prayers](https://github.com/Piano-Walrus/duelCafeCardScripts/tree/main/Scripts/2-Spells/45171524.json). A guide on Rich Text tags can be found [here](https://docs.unity.com/en-us/engine/6000.3/manual/uitoolkits/uielements/uie-work-with-text/uie-rich-text-tags/uie-supported-tags).*
+***NOTE:** The `msg` property also supports Rich Text formatting. This is rarely necessary, but can sometimes help with certain disclaimers, like the one in the script for [Mitsurugi Prayers.](https://github.com/Piano-Walrus/duelCafeCardScripts/tree/main/Scripts/2-Spells/45171524.json) A guide on Rich Text tags can be found [here.](https://docs.unity.com/en-us/engine/6000.3/manual/uitoolkits/uielements/uie-work-with-text/uie-rich-text-tags/uie-supported-tags)*
 
 ## Triggers
 Each command must have a trigger condition. There are currently four ways to specify a command's trigger condition:
