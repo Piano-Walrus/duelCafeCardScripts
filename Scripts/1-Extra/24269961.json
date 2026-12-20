@@ -1,9 +1,8 @@
 "commands":[
 	{
 		"trigger_list":[8,108,10,11,12,13,14],
-		"msg":"Resolve $name's effect?",
 		"options":[
-			"label=Add 1 \"Unchained\" monster from your Deck or GY to your hand¬search(0, 2, [0, 2], \"NAME == %Unchained% && LVL >= 0\")"
+			"label=Add 1 \"Unchained\" monster from your Deck or GY to your hand¬search(0, 255, [0, 2], \"IS_MONSTER && NAME == %Unchained%\")"
 		]
 	}
 ]
