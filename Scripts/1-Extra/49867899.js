@@ -1,4 +1,4 @@
-const searchCondition = "IS_MONSTER && TYPES == fiend && (TYPES == fusion || FRAME == %fusion%)";
+const searchCondition = "TYPES == fiend && (TYPES == fusion || FRAME == %fusion%)";
 
 "commands":[
     {
@@ -18,7 +18,7 @@ const searchCondition = "IS_MONSTER && TYPES == fiend && (TYPES == fusion || FRA
             "label":"Fusion Summon 1 Fiend Fusion Monster from your Extra Deck, by shuffling its materials from your GY into the Deck",
             "script":{
                 debug;
-                search(1,255,[1],\"$searchCondition\");
+                search(1,255,[1],"$searchCondition");
                 then;
                 break_if("$num_searched != 1");
                 split("$desc_searched", "\n");
