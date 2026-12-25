@@ -1,8 +1,0 @@
-"commands":[
-    {
-        "trigger_range":[10,14],
-        "options":[
-            "label=Test effect¬debug¬split(\"$name-$trigger\", \"-\")¬log(\"$split_result[0]  $split_result[1]\")"
-        ]
-    }
-]
