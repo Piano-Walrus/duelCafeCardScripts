@@ -101,6 +101,7 @@ Each option in an `options` object, or any given `execute` command string, can h
 | `excavate_until(STRING)` | Starts from the top of the designated "source" pile, and looks for a card whose name contains the provided string, then reveals that card as if it were searched from the "Search Deck Piles" menu. |
 | `draw(INT)` | Draws a number of cards from the target player's main deck equal to the provided integer. |
 | `break_if(STRING)` | Completely stops execution of the current command if the logical expression provided returns true when evaluated. |
+| `split(STRING, STRING)` | Similar to the `Split()` method in many other programming languages, this splits the first string parameter by the delimiter designated by the second string parameter. This essentially just calls C#'s `Split()` function, with a couple key differences. This outputs the resulting string array to a placeholder variable called `$split_result`, and each element can be queried using the likely-familiar `$split_result[INT]` syntax. Writing this anywhere in a command string after using the `split()` function will simply insert that given element's value, much like how card script placeholder variables work. The length of the array is also stored in a placeholder variable called `$split_count`. |
 | `log(STRING)` | Outputs the provided string to the VRChat log. Literally just calls `Debug.Log(STRING);` in Udon. |
 | `error(STRING)` | Outputs the provided string to the VRChat log as an error. Literally just calls `Debug.LogError(STRING);` in Udon. |
 
