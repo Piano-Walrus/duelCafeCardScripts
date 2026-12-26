@@ -2,7 +2,7 @@
     {
         "trigger_range":[20,24],
         "options":[
-            "label=Add 1 LIGHT Fiend monster from your Deck to your hand, then discard 1 card¬debug¬search(0,255,[0],\"IS_MONSTER && TYPES == fiend && ATTR == light\")¬then¬discard(1)"
+            "label=Add 1 LIGHT Fiend monster from your Deck to your hand, then discard 1 card¬debug¬search(0,255,[0],\"IS_MONSTER && TYPES == fiend && ATTR == light\")¬then¬discard(1, [0], \"IS_MONSTER && NAME == %smith%\", \"Test Message\")"
         ]
     }
 ]
