@@ -10,7 +10,7 @@ const searchCondition = "NAME == %$archetype% && NAME != $name && LOCATION == 4"
         "trigger_range":[10,14],
         "msg":"TEST EFFECT",
         "options":[
-            "label=Test¬search(3,255,[3],\"$searchCondition\")"
+            "label=Test¬debug¬search(3,255,[3],\"$searchCondition\")"
         ]
     }
 ]
