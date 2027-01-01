@@ -5,7 +5,7 @@ const searchCondition = "NAME == %$archetype% && NAME != $name && LOCATION == 4"
     {
         "conditions":{
             "control_self":"$searchCondition",
-            "zone":0
+            "zone":4
         },
         "trigger_range":[10,14],
         "msg":"TEST EFFECT",
