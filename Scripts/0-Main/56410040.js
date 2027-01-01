@@ -1,11 +1,11 @@
 const archetype = "Junk";
-const searchCondition = "NAME == %$archetype% && NAME != $name && LOCATION == 4";
+const searchCondition = "NAME == %$archetype% && NAME != $name && LOCATION == 5";
 
 "commands":[
     {
         "conditions":{
             "control_self":"$searchCondition",
-            "zone":4
+            "zone":5
         },
         "trigger_range":[10,14],
         "msg":"TEST EFFECT",
