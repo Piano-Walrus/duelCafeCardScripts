@@ -187,6 +187,7 @@ The card properties you're able to check in any given logical expression are as 
 | CAN_NORMAL_OR_SET | bool | Essentially just a shortcut for checking if the card 1. is not a ritual monster, and 2. does not contain "Cannot be Normal Summoned/Set" (or a couple other varieties) in its effect text. Note that you should still use something like `IS_MONSTER` alongside this property to specify that you'd only like to search for monsters. |
 | IS_SPELL_OR_TRAP | bool | Whether or not the card is a spell OR a trap. |
 | IS_MONSTER | bool | Whether or not the card is a monster. |
+| LOCATION | int | The zone index of the card's current location (See [Zone Indexes](https://github.com/Piano-Walrus/duelCafeCardScripts/tree/main#zone-indexes)). |
 
 ***NOTE:** When checking a property that is only available on monster cards, you're essentially also filtering out all Spells & Traps from your search results. For example, `LVL <= 2` will not return any spells or traps, and will only return monsters whose levels are 2 or lower.*
 
