@@ -1,0 +1,11 @@
+#ALWAYS_AUTOMATE
+
+"commands":[
+    {
+        "trigger_range":[10,14],
+        "msg":"Resolve $name's on-summon effect?",
+        "options":[
+            "label=Banish the top 8 cards of your Deck face-down¬upto¬source=0¬dest=5¬rand=8"
+        ]
+    }
+]

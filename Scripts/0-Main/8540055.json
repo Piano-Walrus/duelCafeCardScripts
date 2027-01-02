@@ -1,0 +1,21 @@
+#ALWAYS_AUTOMATE
+
+"commands":[
+    {
+        "trigger_range":[10,14],
+        "msg":"Resolve $name's on-summon effect?",
+        "options":[
+            "label=Banish the top 3 cards of your Deck face-down¬upto¬source=0¬dest=5¬rand=3"
+        ]
+    },
+    {
+        "conditions":{
+            "control_self":"IS_MONSTER && LVL >= 5 && NAME == %Trirealm Rift%",
+            "zone":5
+        },
+        "msg":"Resolve $name's ignition effect?",
+        "options":[
+          "label=Special Summon 1 of your face-down banished Level 5 or higher \"Trirealm Rift\" monsters¬search(3,255,[3],\"IS_MONSTER && LVL >= 5 && NAME == %Trirealm Rift% && LOCATION == 5\")"
+        ]
+    }
+]

@@ -1,0 +1,21 @@
+#ALWAYS_AUTOMATE
+
+"commands":[
+    {
+        "trigger_range":[10,14],
+        "msg":"Resolve $name's on-summon effect?",
+        "options":[
+            "label=Banish the top 2 cards of your Deck face-down¬upto¬source=0¬dest=5¬rand=2"
+        ]
+    },
+    {
+        "conditions":{
+            "control_self":"IS_SPELL_OR_TRAP && NAME == %Trirealm Rift%",
+            "zone":5
+        },
+        "msg":"Resolve $name's ignition effect?",
+        "options":[
+            "label=Add up to 2 of your face-down banished \"Trirealm Rift\" Spells/Traps with different names to your hand¬search(3,255,[3],\"IS_SPELL_OR_TRAP && NAME == %Trirealm Rift% && LOCATION == 5\")"
+        ]
+    }
+]

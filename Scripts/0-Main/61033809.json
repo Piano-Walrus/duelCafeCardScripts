@@ -1,0 +1,29 @@
+#ALWAYS_AUTOMATE
+
+"commands":[
+    {
+        "trigger_range":[10,14],
+        "msg":"Resolve $name's on-summon effect?",
+        "options":[
+            "label=Banish the top 5 cards of your Deck face-down¬upto¬source=0¬dest=5¬rand=5"
+        ]
+    },
+    {
+        "conditions":{
+            "AND":[
+                {
+                    "prev_zone":6
+                },
+                {
+                    "control_self":"IS_MONSTER && LVL != 5 && NAME == %Trirealm Rift%",
+                    "zone":5
+                }
+            ]
+        }, 
+        "trigger":5,
+        "msg":"Finish resolving $name's effect?",
+        "options":[
+            "label=Add 1 of your face-down banished \"Trirealm Rift\" cards, except a Level 5 monster¬search(3,255,[3],\"IS_MONSTER && LVL != 5 && NAME == %Trirealm Rift% && LOCATION == 5\")"
+        ]
+    }
+]
